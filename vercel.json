@@ -1,5 +1,5 @@
 {
-     "installCommand": "npm install --legacy-peer-deps",
-     "buildCommand": "npm run build",
-     "outputDirectory": "dist"
-   }
+  "installCommand": "npm install --legacy-peer-deps",
+  "buildCommand": "npm run build && cp index.html dist/index.html",
+  "outputDirectory": "dist"
+}
